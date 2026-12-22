@@ -1,0 +1,12 @@
+name: aml_biomarkers
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - scipy
+  - matplotlib
+  - pip
+  - pip:
+      - lifelines
