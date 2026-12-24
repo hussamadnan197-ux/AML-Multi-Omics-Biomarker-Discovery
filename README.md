@@ -3,7 +3,7 @@
 Survival analysis of somatic mutations in acute myeloid leukemia (AML) using the real
 TCGA-LAML PanCancer Atlas cohort (cBioPortal, `laml_tcga_pan_can_atlas_2018`).
 
-**Author:** Hussam Adnan ([@hussamadnan197-ux](https://github.com/hussamadnan197-ux)) · BSc Biology · Genomic Data Science Specialization (Johns Hopkins University, Coursera)
+**Author:** Husam Faed Adnan ([@hussamadnan197-ux](https://github.com/hussamadnan197-ux)) · BSc Biology · Genomic Data Science Specialization (Johns Hopkins University, Coursera)
 
 **Key findings**
 - TP53 mutation is the strongest single prognostic marker (HR 3.6, FDR 0.0003).
